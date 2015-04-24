@@ -118,7 +118,7 @@ updated. Every prop we can pass needs to be documented/examplified.
     - [ ] Tooltip
     - [ ] Well
   - Clear needs [documentation issues](https://github.com/react-bootstrap/react-bootstrap/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+better+docs%22)
-    - [ ] [#562](https://github.com/react-bootstrap/react-bootstrap/issues/562)
+    - [x] [#562](https://github.com/react-bootstrap/react-bootstrap/issues/562)
     - [ ] [#470](https://github.com/react-bootstrap/react-bootstrap/issues/470)
     - [ ] [#466](https://github.com/react-bootstrap/react-bootstrap/issues/466)
     - [ ] [#440](https://github.com/react-bootstrap/react-bootstrap/issues/440)
