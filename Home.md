@@ -5,17 +5,19 @@ These wiki pages are primarily intended to aid in documenting patterns and pract
 ## 1.0.0 Roadmap [DRAFT]
 
 While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.com/pieterv) have done an amazing job at getting this project started we have a lot of work to do to declare this library ready for a 1.0.0 release. As mentioned in the [Maintaining - Releases](https://github.com/react-bootstrap/react-bootstrap/blob/master/MAINTAINING.md#releases) documentation we will do everything in power to ensure that [semver](http://semver.org/) guidelines are followed. The question is when do we draw a line in the sand where we are comfortable that a 1.0.0 release is ready. The following guidelines should be considered to make that declaration.
-
+- __Favicon__ - Short but important for branding, add the RB logo as favicon for docs site.
 - __Consistent API__ - From component to component we should ensure that similar concepts are implemented in a clear an intuitive manner.
   - [ ] __`onClick` handlers__ - function signature `function(event, [eventKey])`
     - on anchors we don't call `e.preventDefault()` that should be left to the consumer.
   - [ ] __`onSelect` handlers__ - Ongoing conversation [#419](https://github.com/react-bootstrap/react-bootstrap/issues/419)
 - [ ] __styleMap__ - https://github.com/react-bootstrap/react-bootstrap/blob/master/src/styleMaps.js Trevor Robinson did some great work to make this better than it was, but this is being used blindly by many components still. There are still issues with this where not all components apply all classes. For example a `Button` component does not have css defined for `tabs` or `pills` which this implementation will allow. Some investigation to a proper solution is still needed.
+- __Simple Components__ - [#56](https://github.com/react-bootstrap/react-bootstrap/issues/56)
 - __Accessibility__ - Each component needs to be thoroughly investigated to ensure Web Accessibility standards are being accounted for. There's some great documentation on this by [WebAim](http://webaim.org/intro/) which is a non-profit organization that is an advocate for Web Accessibility standards and implementation. This is an important element for those organizations which must meet strict guidelines required by law in both the [United States and Internationally](http://webaim.org/intro/#standards). It's important to note that seeking after this will not only benefit those with disabilities. For example keyboard functionality with each of these components can be used by most people regardless of their capabilities.
   - [ ] Accordion
   - [ ] Affix
   - [ ] Alert
   - [ ] Badge
+  - [ ] Breadcrumb
   - [ ] Button
   - [ ] ButtonGroup
   - [ ] ButtonToolbar
@@ -27,12 +29,14 @@ While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.c
   - [ ] DropdownMenu
   - [ ] Glyphicon
   - [ ] Grid
+  - [ ] Icon
   - [ ] Input
   - [ ] Interpolate
   - [ ] Jumbotron
   - [ ] Label
   - [ ] ListGroup
   - [ ] ListGroupItem
+  - [ ] Media
   - [ ] MenuItem
   - [ ] Modal
   - [ ] Nav
@@ -40,6 +44,7 @@ While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.c
   - [ ] NavItem
   - [ ] ModalTrigger
   - [ ] OverlayTrigger
+  - [ ] Pagination
   - [ ] PageHeader
   - [ ] Panel
   - [ ] PanelGroup
@@ -53,5 +58,78 @@ While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.c
   - [ ] TabbedArea
   - [ ] Table
   - [ ] TabPane
+  - [ ] Thumbnail
   - [ ] Tooltip
   - [ ] Well
+- __Documentation__ The documentation is good in its whole but is lacking a lot.  
+First thing to do is add a introduction page to the project. Splitting the 
+documentation the same way bootstrap site is divided would also help people get 
+around in an easier way. Also the documentation for each component needs to be 
+updated. Every prop we can pass needs to be documented/examplified.
+  - [ ] [#149](https://github.com/react-bootstrap/react-bootstrap/issues/149) Add an introduction page
+  - [ ] Split the documentation in the same section as Bootstrap
+  - Update per-components documentation
+    - [ ] Accordion
+    - [ ] Affix
+    - [ ] Alert
+    - [ ] Badge
+    - [ ] Breadcrumb
+    - [ ] Button
+    - [ ] ButtonGroup
+    - [ ] ButtonToolbar
+    - [ ] CollapsableNav
+    - [ ] Carousel
+    - [ ] CarouselItem
+    - [ ] Col
+    - [ ] DropdownButton
+    - [ ] DropdownMenu
+    - [ ] Glyphicon
+    - [ ] Grid
+    - [ ] Icon
+    - [ ] Input
+    - [ ] Interpolate
+    - [ ] Jumbotron
+    - [ ] Label
+    - [ ] ListGroup
+    - [ ] ListGroupItem
+    - [ ] Media
+    - [ ] MenuItem
+    - [ ] Modal
+    - [ ] Nav
+    - [ ] Navbar
+    - [ ] NavItem
+    - [ ] ModalTrigger
+    - [ ] OverlayTrigger
+    - [ ] Pagination
+    - [ ] PageHeader
+    - [ ] Panel
+    - [ ] PanelGroup
+    - [ ] PageItem
+    - [ ] Pager
+    - [ ] Popover
+    - [ ] ProgressBar
+    - [ ] Row
+    - [ ] SplitButton
+    - [ ] SubNav
+    - [ ] TabbedArea
+    - [ ] Table
+    - [ ] TabPane
+    - [ ] Thumbnail
+    - [ ] Tooltip
+    - [ ] Well
+  - Clear needs [documentation issues](https://github.com/react-bootstrap/react-bootstrap/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+better+docs%22)
+    - [ ] [#562](https://github.com/react-bootstrap/react-bootstrap/issues/562)
+    - [ ] [#470](https://github.com/react-bootstrap/react-bootstrap/issues/470)
+    - [ ] [#466](https://github.com/react-bootstrap/react-bootstrap/issues/466)
+    - [ ] [#440](https://github.com/react-bootstrap/react-bootstrap/issues/440)
+    - [ ] [#432](https://github.com/react-bootstrap/react-bootstrap/issues/432)
+    - [ ] [#428](https://github.com/react-bootstrap/react-bootstrap/issues/428)
+    - [ ] [#419](https://github.com/react-bootstrap/react-bootstrap/issues/419)
+    - [ ] [#368](https://github.com/react-bootstrap/react-bootstrap/issues/368)
+    - [ ] [#297](https://github.com/react-bootstrap/react-bootstrap/issues/297)
+    - [ ] [#282](https://github.com/react-bootstrap/react-bootstrap/issues/282) - Example with Rails
+    - [ ] [#233](https://github.com/react-bootstrap/react-bootstrap/issues/233)
+    - [ ] [#200](https://github.com/react-bootstrap/react-bootstrap/issues/200)
+    - [ ] [#190](https://github.com/react-bootstrap/react-bootstrap/issues/190)
+    - [ ] [#157](https://github.com/react-bootstrap/react-bootstrap/issues/157)
+    - [ ] [#129](https://github.com/react-bootstrap/react-bootstrap/issues/129)
