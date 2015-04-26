@@ -67,6 +67,7 @@ First thing to do is add a introduction page to the project. Splitting the
 documentation the same way bootstrap site is divided would also help people get 
 around in an easier way. Also the documentation for each component needs to be 
 updated. Every prop we can pass needs to be documented/examplified.
+  - [ ] Code Highlighthing everywhere [#94](https://github.com/react-bootstrap/react-bootstrap/issues/94)
   - [ ] [#149](https://github.com/react-bootstrap/react-bootstrap/issues/149) Add an introduction page
   - [ ] Split the documentation in the same section as Bootstrap
   - Update per-components documentation
