@@ -63,14 +63,14 @@ While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.c
   - [ ] Tooltip
   - [ ] Well
 - __Documentation__ The documentation is good in its whole but is lacking a lot.  
-First thing to do is add a introduction page to the project. Splitting the 
-documentation the same way bootstrap site is divided would also help people get 
+First thing to do is add an introduction page to the project. Splitting the 
+documentation the same way bootstrap site does would also help people get 
 around in an easier way. Also the documentation for each component needs to be 
 updated. Every prop we can pass needs to be documented/examplified.
-  - [ ] Code Highlighthing everywhere [#94](https://github.com/react-bootstrap/react-bootstrap/issues/94)
+  - [ ] Code Highlighting everywhere [#94](https://github.com/react-bootstrap/react-bootstrap/issues/94)
   - [ ] [#149](https://github.com/react-bootstrap/react-bootstrap/issues/149) Add an introduction page
-  - [ ] Split the documentation in the same section as Bootstrap
-  - Update per-components documentation
+  - [ ] Split the documentation the same way Bootstrap does
+  - Update per-component documentation
     - [ ] Accordion
     - [ ] Affix
     - [ ] Alert
@@ -119,7 +119,7 @@ updated. Every prop we can pass needs to be documented/examplified.
     - [ ] Thumbnail
     - [ ] Tooltip
     - [ ] Well
-  - Clear needs [documentation issues](https://github.com/react-bootstrap/react-bootstrap/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+better+docs%22)
+  - [The list](https://github.com/react-bootstrap/react-bootstrap/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+better+docs%22) of `needs better docs` issues
     - [x] [#562](https://github.com/react-bootstrap/react-bootstrap/issues/562)
     - [ ] [#470](https://github.com/react-bootstrap/react-bootstrap/issues/470)
     - [ ] [#466](https://github.com/react-bootstrap/react-bootstrap/issues/466)
