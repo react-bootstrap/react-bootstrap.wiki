@@ -2,7 +2,7 @@
 
 These wiki pages are primarily intended to aid in documenting patterns and practices used in developing this library. User documentation can be found at http://react-bootstrap.github.io/
 
-## 1.0.0 Roadmap [DRAFT]
+## 1.0.0 Roadmap
 
 While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.com/pieterv) have done an amazing job at getting this project started we have a lot of work to do to declare this library ready for a 1.0.0 release. As mentioned in the [Maintaining - Releases](https://github.com/react-bootstrap/react-bootstrap/blob/master/MAINTAINING.md#releases) documentation we will do everything in power to ensure that [semver](http://semver.org/) guidelines are followed. The question is when do we draw a line in the sand where we are comfortable that a 1.0.0 release is ready. The following guidelines should be considered to make that declaration.
 - __Favicon__ - Short but important for branding, add the RB logo as favicon for docs site.
