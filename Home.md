@@ -136,3 +136,4 @@ updated. Every prop we can pass needs to be documented/examplified.
     - [ ] [#190](https://github.com/react-bootstrap/react-bootstrap/issues/190)
     - [ ] [#157](https://github.com/react-bootstrap/react-bootstrap/issues/157)
     - [ ] [#129](https://github.com/react-bootstrap/react-bootstrap/issues/129)
+- [ ] Do not forget to remove `warning about pre-1.0.0` API changes from Start page.
