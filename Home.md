@@ -69,7 +69,7 @@ documentation the same way bootstrap site does would also help people get
 around in an easier way. Also the documentation for each component needs to be 
 updated. Every prop we can pass needs to be documented/examplified.
   - [ ] Code Highlighting everywhere [#94](https://github.com/react-bootstrap/react-bootstrap/issues/94)
-  - [ ] [#149](https://github.com/react-bootstrap/react-bootstrap/issues/149) Add an introduction page
+  - [x] [#149](https://github.com/react-bootstrap/react-bootstrap/issues/149) Add an introduction page
   - [ ] Split the documentation the same way Bootstrap does
   - Update per-component documentation
     - [ ] Accordion
