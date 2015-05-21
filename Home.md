@@ -70,6 +70,7 @@ around in an easier way. Also the documentation for each component needs to be
 updated. Every prop we can pass needs to be documented/examplified.
   - [ ] Code Highlighting everywhere [#94](https://github.com/react-bootstrap/react-bootstrap/issues/94)
   - [x] [#149](https://github.com/react-bootstrap/react-bootstrap/issues/149) Add an introduction page
+  - [ ] Prop documentation [#716](https://github.com/react-bootstrap/react-bootstrap/issues/716)
   - [ ] Split the documentation the same way Bootstrap does
   - Update per-component documentation
     - [ ] Accordion
