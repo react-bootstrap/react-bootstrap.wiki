@@ -41,7 +41,7 @@ While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.c
   - [ ] Media
   - [ ] MenuItem
   - [x] Modal. [#612](https://github.com/react-bootstrap/react-bootstrap/issues/612) Focus on modal dialogs.
-  - [ ] Modal. [#723](https://github.com/react-bootstrap/react-bootstrap/issues/723) When a Modal is open keep focus on the Modal.
+  - [x] Modal. [#723](https://github.com/react-bootstrap/react-bootstrap/issues/723) When a Modal is open keep focus on the Modal.
   - [ ] Nav
   - [ ] Navbar
   - [ ] NavItem
