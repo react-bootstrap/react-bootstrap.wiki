@@ -40,8 +40,8 @@ While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.c
   - [ ] ListGroupItem
   - [ ] Media
   - [ ] MenuItem
-  - [x] Modal. #612 Focus on modal dialogs.
-  - [ ] Modal. #723 When a Modal is open keep focus on the Modal.
+  - [x] Modal. [#612] Focus on modal dialogs.
+  - [ ] Modal. [#723] When a Modal is open keep focus on the Modal.
   - [ ] Nav
   - [ ] Navbar
   - [ ] NavItem
