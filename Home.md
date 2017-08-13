@@ -2,19 +2,30 @@
 
 These wiki pages are primarily intended to aid in documenting patterns and practices used in developing this library. User documentation can be found at http://react-bootstrap.github.io/
 
+
 ## 1.0.0 Roadmap
 
-While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.com/pieterv) have done an amazing job at getting this project started we have a lot of work to do to declare this library ready for a 1.0.0 release. As mentioned in the [Maintaining - Releases](https://github.com/react-bootstrap/react-bootstrap/blob/master/MAINTAINING.md#releases) documentation we will do everything in power to ensure that [semver](http://semver.org/) guidelines are followed. The question is when do we draw a line in the sand where we are comfortable that a 1.0.0 release is ready. The following guidelines should be considered to make that declaration.
+While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.com/pieterv) have done an amazing job at getting this project started, we have a lot of work to do to declare this library ready for a 1.0.0 release. As mentioned in the [Maintaining - Releases](https://github.com/react-bootstrap/react-bootstrap/blob/master/MAINTAINING.md#releases) documentation, we will do everything in our power to ensure that [semver](http://semver.org/) guidelines are followed. Currently, the question stands, when is the best time we can confidently release 1.0.0. The following guidelines should be considered to make such a declaration.
+
 - [x] __Favicon__ - Short but important for branding, add the RB logo as favicon for docs site.
-- [ ] __Consistent API__ - From component to component we should ensure that similar concepts are implemented in a clear an intuitive manner.
+
+- [ ] __Consistent API__ - From component to component we should ensure that similar concepts are implemented in a clear and intuitive manner.
+
   - [ ] __`onClick` handlers__ - function signature `function(event, [eventKey])`
-    - on anchors we don't call `e.preventDefault()` that should be left to the consumer.
+    - On anchors, we don't call `e.preventDefault()` that should be left to the consumer.
+
   - [ ] __`onSelect` handlers__ - Ongoing conversation [#419](https://github.com/react-bootstrap/react-bootstrap/issues/419)
+
   - [ ] Correct English on Components name *(Collapsable => Collapsible)* [#425](https://github.com/react-bootstrap/react-bootstrap/issues/425)
-  - [ ] Figure out either a naming scheme or something for applying classNames for nested elements within a component. See [#560](https://github.com/react-bootstrap/react-bootstrap/issues/560) and [#517](https://github.com/react-bootstrap/react-bootstrap/issues/517)
-- [x] __styleMap__ - https://github.com/react-bootstrap/react-bootstrap/blob/master/src/styleMaps.js Trevor Robinson did some great work to make this better than it was, but this is being used blindly by many components still. There are still issues with this where not all components apply all classes. For example a `Button` component does not have css defined for `tabs` or `pills` which this implementation will allow. Some investigation to a proper solution is still needed.
+
+  - [ ] Figure out either a naming scheme or another method for applying classNames for nested elements within a component. See [#560](https://github.com/react-bootstrap/react-bootstrap/issues/560) and [#517](https://github.com/react-bootstrap/react-bootstrap/issues/517)
+
+- [x] [__styleMap__](https://github.com/react-bootstrap/react-bootstrap/blob/master/src/styleMaps.js) - [Trevor Robinson](https://github.com/trevrob) did fantastic work on improvements, but, unfortunately, it is still being used blindly by many components. One issue with this is some components are failing to apply classes. For example, a `Button` component does not currently have CSS defined for `tabs` or `pills`, which this implementation should allow. Further investigation is still needed to find a proper solution.
+
 - [x] __Simple Components__ - [#56](https://github.com/react-bootstrap/react-bootstrap/issues/56)
-- [ ] __Accessibility__ - Each component needs to be thoroughly investigated to ensure Web Accessibility standards are being accounted for. There's some great documentation on this by [WebAim](http://webaim.org/intro/) which is a non-profit organization that is an advocate for Web Accessibility standards and implementation. This is an important element for those organizations which must meet strict guidelines required by law in both the [United States and Internationally](http://webaim.org/intro/#standards). It's important to note that seeking after this will not only benefit those with disabilities. For example keyboard functionality with each of these components can be used by most people regardless of their capabilities.
+
+- [ ] __Accessibility__ - Each component needs to be thoroughly investigated to ensure Web Accessibility standards are being incorporated. There's a great piece of documentation by [WebAim](http://webaim.org/intro/), which is a non-profit organization and an advocate for Web Accessibility standards and implementation. The Web Accessibility standards are an important element for organizations who must meet strict guidelines required by law in both the [United States and Internationally](http://webaim.org/intro/#standards). It's important to note that seeking after these standards and implementations will not only benefit those with disabilities, but every user. For example, keyboard functionality with each of these components can be used by most people regardless of any handicaps.
+
   - [ ] Accordion
   - [ ] Affix
   - [ ] Alert
@@ -64,16 +75,20 @@ While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.c
   - [ ] Thumbnail
   - [ ] Tooltip
   - [ ] Well
-- [ ] __Documentation__ The documentation is good in its whole but is lacking a lot.  
-First thing to do is add an introduction page to the project. Splitting the 
-documentation the same way bootstrap site does would also help people get 
-around in an easier way. Also the documentation for each component needs to be 
-updated. Every prop we can pass needs to be documented/examplified.
+
+- [ ] __Documentation__ The documentation is good in whole, but still lacks.  
+The first thing to do is add an introduction page to the project. Splitting the documentation similar to Bootstrap's site would help people navigate around the web page. Also, the documentation for each component needs to be updated. Every prop we pass needs to be documented/exemplified as well.
+
   - [ ] Code Highlighting everywhere [#94](https://github.com/react-bootstrap/react-bootstrap/issues/94)
+
   - [x] [#149](https://github.com/react-bootstrap/react-bootstrap/issues/149) Add an introduction page
+
   - [ ] Prop documentation [#716](https://github.com/react-bootstrap/react-bootstrap/issues/716)
+
   - [ ] Split the documentation the same way Bootstrap does
+
   - [ ] Update per-component documentation
+
     - [ ] Accordion
     - [ ] Affix
     - [ ] Alert
@@ -122,7 +137,9 @@ updated. Every prop we can pass needs to be documented/examplified.
     - [ ] Thumbnail
     - [ ] Tooltip
     - [ ] Well
+
   - [ ] [The list](https://github.com/react-bootstrap/react-bootstrap/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+better+docs%22) of `needs better docs` issues
+
     - [x] [#562](https://github.com/react-bootstrap/react-bootstrap/issues/562)
     - [ ] [#470](https://github.com/react-bootstrap/react-bootstrap/issues/470)
     - [ ] [#466](https://github.com/react-bootstrap/react-bootstrap/issues/466)
@@ -138,4 +155,5 @@ updated. Every prop we can pass needs to be documented/examplified.
     - [ ] [#190](https://github.com/react-bootstrap/react-bootstrap/issues/190)
     - [ ] [#157](https://github.com/react-bootstrap/react-bootstrap/issues/157)
     - [ ] [#129](https://github.com/react-bootstrap/react-bootstrap/issues/129)
+
 - [ ] Do not forget to remove `warning about pre-1.0.0` API changes from Start page.
