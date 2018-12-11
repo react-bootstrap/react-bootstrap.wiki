@@ -138,22 +138,22 @@ The first thing to do is add an introduction page to the project. Splitting the 
     - [ ] Tooltip
     - [ ] Well
 
-  - [ ] [The list](https://github.com/react-bootstrap/react-bootstrap/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+better+docs%22) of `needs better docs` issues
+  - [x] [The list](https://github.com/react-bootstrap/react-bootstrap/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+better+docs%22) of `needs better docs` issues
 
     - [x] [#562](https://github.com/react-bootstrap/react-bootstrap/issues/562)
-    - [ ] [#470](https://github.com/react-bootstrap/react-bootstrap/issues/470)
-    - [ ] [#466](https://github.com/react-bootstrap/react-bootstrap/issues/466)
-    - [ ] [#440](https://github.com/react-bootstrap/react-bootstrap/issues/440)
-    - [ ] [#432](https://github.com/react-bootstrap/react-bootstrap/issues/432)
-    - [ ] [#428](https://github.com/react-bootstrap/react-bootstrap/issues/428)
-    - [ ] [#419](https://github.com/react-bootstrap/react-bootstrap/issues/419)
-    - [ ] [#368](https://github.com/react-bootstrap/react-bootstrap/issues/368)
-    - [ ] [#297](https://github.com/react-bootstrap/react-bootstrap/issues/297)
-    - [ ] [#282](https://github.com/react-bootstrap/react-bootstrap/issues/282) - Example with Rails
-    - [ ] [#233](https://github.com/react-bootstrap/react-bootstrap/issues/233)
-    - [ ] [#200](https://github.com/react-bootstrap/react-bootstrap/issues/200)
-    - [ ] [#190](https://github.com/react-bootstrap/react-bootstrap/issues/190)
-    - [ ] [#157](https://github.com/react-bootstrap/react-bootstrap/issues/157)
-    - [ ] [#129](https://github.com/react-bootstrap/react-bootstrap/issues/129)
+    - [x] [#470](https://github.com/react-bootstrap/react-bootstrap/issues/470)
+    - [x] [#466](https://github.com/react-bootstrap/react-bootstrap/issues/466)
+    - [x] [#440](https://github.com/react-bootstrap/react-bootstrap/issues/440)
+    - [x] [#432](https://github.com/react-bootstrap/react-bootstrap/issues/432)
+    - [x] [#428](https://github.com/react-bootstrap/react-bootstrap/issues/428)
+    - [x] [#419](https://github.com/react-bootstrap/react-bootstrap/issues/419)
+    - [x] [#368](https://github.com/react-bootstrap/react-bootstrap/issues/368)
+    - [x] [#297](https://github.com/react-bootstrap/react-bootstrap/issues/297)
+    - [x] [#282](https://github.com/react-bootstrap/react-bootstrap/issues/282) - Example with Rails
+    - [x] [#233](https://github.com/react-bootstrap/react-bootstrap/issues/233)
+    - [x] [#200](https://github.com/react-bootstrap/react-bootstrap/issues/200)
+    - [x] [#190](https://github.com/react-bootstrap/react-bootstrap/issues/190)
+    - [x] [#157](https://github.com/react-bootstrap/react-bootstrap/issues/157)
+    - [x] [#129](https://github.com/react-bootstrap/react-bootstrap/issues/129)
 
 - [ ] Do not forget to remove `warning about pre-1.0.0` API changes from Start page.
