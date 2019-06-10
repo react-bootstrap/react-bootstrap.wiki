@@ -14,11 +14,11 @@ While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.c
   - [ ] __`onClick` handlers__ - function signature `function(event, [eventKey])`
     - On anchors, we don't call `e.preventDefault()` that should be left to the consumer.
 
-  - [ ] __`onSelect` handlers__ - Ongoing conversation [#419](https://github.com/react-bootstrap/react-bootstrap/issues/419)
+  - [x] __`onSelect` handlers__ - Ongoing conversation [#419](https://github.com/react-bootstrap/react-bootstrap/issues/419)
 
-  - [ ] Correct English on Components name *(Collapsable => Collapsible)* [#425](https://github.com/react-bootstrap/react-bootstrap/issues/425)
+  - [x] Correct English on Components name *(Collapsable => Collapsible)* [#425](https://github.com/react-bootstrap/react-bootstrap/issues/425)
 
-  - [ ] Figure out either a naming scheme or another method for applying classNames for nested elements within a component. See [#560](https://github.com/react-bootstrap/react-bootstrap/issues/560) and [#517](https://github.com/react-bootstrap/react-bootstrap/issues/517)
+  - [x] Figure out either a naming scheme or another method for applying classNames for nested elements within a component. See [#560](https://github.com/react-bootstrap/react-bootstrap/issues/560) and [#517](https://github.com/react-bootstrap/react-bootstrap/issues/517)
 
 - [x] [__styleMap__](https://github.com/react-bootstrap/react-bootstrap/blob/master/src/styleMaps.js) - [Trevor Robinson](https://github.com/trevrob) did fantastic work on improvements, but, unfortunately, it is still being used blindly by many components. One issue with this is some components are failing to apply classes. For example, a `Button` component does not currently have CSS defined for `tabs` or `pills`, which this implementation should allow. Further investigation is still needed to find a proper solution.
 
@@ -79,11 +79,11 @@ While [@stevoland](https://github.com/stevoland) and [@pieterv](https://github.c
 - [ ] __Documentation__ The documentation is good in whole, but still lacks.  
 The first thing to do is add an introduction page to the project. Splitting the documentation similar to Bootstrap's site would help people navigate around the web page. Also, the documentation for each component needs to be updated. Every prop we pass needs to be documented/exemplified as well.
 
-  - [ ] Code Highlighting everywhere [#94](https://github.com/react-bootstrap/react-bootstrap/issues/94)
+  - [x] Code Highlighting everywhere [#94](https://github.com/react-bootstrap/react-bootstrap/issues/94)
 
   - [x] [#149](https://github.com/react-bootstrap/react-bootstrap/issues/149) Add an introduction page
 
-  - [ ] Prop documentation [#716](https://github.com/react-bootstrap/react-bootstrap/issues/716)
+  - [x] Prop documentation [#716](https://github.com/react-bootstrap/react-bootstrap/issues/716)
 
   - [ ] Split the documentation the same way Bootstrap does
 
